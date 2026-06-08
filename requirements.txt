@@ -1,0 +1,14 @@
+# Dynamic File Compression Utility — Python Dependencies
+# =========================================================
+# Core compression codecs (optional but strongly recommended)
+zstandard>=0.21.0       # zstd codec — best speed/ratio balance
+brotli>=1.0.9           # brotli codec — best for web/text content
+
+# Testing framework
+pytest>=7.4.0
+pytest-cov>=4.1.0       # coverage reporting
+
+# Development utilities (optional)
+black>=23.0.0            # code formatter
+flake8>=6.0.0            # linter
+mypy>=1.4.0              # static type checker

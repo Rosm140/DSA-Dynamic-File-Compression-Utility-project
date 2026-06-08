@@ -1,0 +1,14 @@
+{
+  "original_path": "C:\\Users\\ROHIT\\Documents\\Dynamic-File-Compression-Utility\\sample.txt",
+  "original_name": "sample.txt",
+  "compressed_path": "C:\\Users\\ROHIT\\Documents\\Dynamic-File-Compression-Utility\\sample.txt.zst",
+  "original_size": 72,
+  "compressed_size": 70,
+  "compression_ratio": 2.78,
+  "codec": "zstd",
+  "level": 3,
+  "sha256": "0d4844dcdc9f9dca6c5b0c4c64c282841dd393029d45a3f864a29b40076b1c8a",
+  "timestamp": "2026-06-07T15:32:37.869067",
+  "mode": "chunked",
+  "skipped": false
+}
